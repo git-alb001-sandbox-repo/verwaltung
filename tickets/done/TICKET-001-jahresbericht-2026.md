@@ -46,3 +46,9 @@ Erstelle den **Jahresbericht 2026** für den GBS Bodensee e. V. samt seiner Einr
 - Statuswechsel doing → done **nur** auf Andreas' Anweisung (er prüft jeden Schritt manuell)
 - Paketinstallationen vorher ankündigen
 - Löschen und Pushen nur nach Rückfrage
+
+## Abnahme durch Andreas
+Abgenommen am 29.12.2026 (mündlich im Chat: „ticket-01 ist abgenommen").
+Ergebnis liegt in output/jahresbericht-2026/ (DOCX + Markdown + OFFENE-PUNKTE.md).
+Offene Punkte aus OFFENE-PUNKTE.md bleiben als Folgeaufgaben bestehen
+(Grußwort-Freigabe, Motto, Mitgliederzahlen, Finanzzahlen 2026 u. a.).
